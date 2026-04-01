@@ -1,0 +1,33 @@
+{
+  "user": "H4CK3R",
+  "total_points": 50,
+  "solved": {
+    "crypto_001": {
+      "solved_at": "2026-03-21T19:09:07.625119",
+      "points_earned": 50,
+      "hints_used": true,
+      "attempts": 12,
+      "category": "cryptography",
+      "difficulty": "easy"
+    }
+  },
+  "attempts": {
+    "crypto_001": 11
+  },
+  "streak": {
+    "current": 1,
+    "last_solve_date": "2026-03-21",
+    "longest": 1
+  },
+  "stats": {
+    "total_attempts": 11,
+    "total_hints": 1,
+    "sessions": 0
+  },
+  "milestones": {
+    "level_ups_shown": 0
+  },
+  "created_at": "2026-03-20T19:20:36.233611",
+  "updated_at": "2026-03-21T19:09:07.625147",
+  "hints_pending": {}
+}

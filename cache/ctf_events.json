@@ -1,0 +1,322 @@
+[
+  {
+    "organizers": [
+      {
+        "id": 155678,
+        "name": "FR13NDS TEAM"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3204/",
+    "ctf_id": 1547,
+    "weight": 0.0,
+    "duration": {
+      "hours": 12,
+      "days": 0
+    },
+    "live_feed": "",
+    "logo": "https://ctftime.org//media/events/icon-black.png",
+    "id": 3204,
+    "title": "AITU CTF 2026 Quals",
+    "start": "2026-03-23T07:00:00+00:00",
+    "participants": 26,
+    "location": "",
+    "finish": "2026-03-23T19:00:00+00:00",
+    "description": "AITU CTF 2026 is an annual cybersecurity competition and one of the largest information security events in Kazakhstan organized by FR13NDS TEAM.\r\n\r\nThe competition consists of two stages:\r\n\r\n1) Online Qualifier - March 23, 2026\r\nFormat: Jeopardy CTF\r\nTeams of up to 5 members will compete in a wide range of cybersecurity challenges. Participation is open to teams worldwide.\r\nBased on the qualifier results, the following teams will advance to the onsite final:\r\n- Top 10 teams from Kazakhstan\r\n- Top 5 international teams\r\n\r\n2) Onsite Final - April 22\u201323, 2026\r\nAstana IT University, Astana, Kazakhstan\r\nFormat: Cyber Range Competition\r\nFinalists will compete on the cyber range, where they will face realistic Red Team scenarios designed to closely simulate real-world enterprise infrastructure, including Active Directory environments.\r\n\r\nA special highlight of the final is an additional Hardware tasks and GEOINT competition based on GeoGuessr, held in a single-elimination format. ",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "Prize pool in the Finals: $2000 + cash prizes for GeoGuessr game",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Open",
+    "url": "https://ctf.fr13nds.team/",
+    "public_votable": true
+  },
+  {
+    "organizers": [
+      {
+        "id": 426714,
+        "name": "UpsideCTF"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3188/",
+    "ctf_id": 1535,
+    "weight": 0.0,
+    "duration": {
+      "hours": 0,
+      "days": 1
+    },
+    "live_feed": "",
+    "logo": "",
+    "id": 3188,
+    "title": "Stranger's CTF - Techtrix '26",
+    "start": "2026-03-26T07:30:00+00:00",
+    "participants": 13,
+    "location": "",
+    "finish": "2026-03-27T07:30:00+00:00",
+    "description": "Welcome to Stranger's CTF! Hosted by RCCIIT in Kolkata, India, this is a Jeopardy-style Capture The Flag competition featuring a custom, Stranger Things-themed infrastructure. \r\n\r\nPrepare to test your skills across Web Exploitation, Reverse Engineering, Binary Exploitation, Forensics, and Cryptography. \r\n\r\nWill you escape the Upside Down? \r\n\r\n* Team Size: Up to 3 members.\r\n* Format: Onsite / Jeopardy",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "STRANGER'S CTF - TECHTRIX '26 PRIZE POOL\r\n[1st Place: The Champion]\r\n\r\nCash Prize: INR 600\r\n\r\n1x CRTP Voucher (Certified Red Team Professional by Altered Security - Worth INR 20,600!)\r\n\r\n1x .XYZ Domain (1-Year Free Domain)\r\n\r\n9x APIsec University Vouchers (Choose from: CASA, ACP, or APU+)\r\n\r\nDirect Internship Interview Pipeline (Top 50 Leaderboard)\r\n\r\n[2nd Place]\r\n\r\n1x .XYZ Domain (1-Year Free Domain)\r\n\r\n9x APIsec University Vouchers (Choose from: CASA, ACP, or APU+)\r\n\r\nDirect Internship Interview Pipeline (Top 50 Leaderboard)\r\n\r\n[3rd Place]\r\n\r\n1x .XYZ Domain (1-Year Free Domain)\r\n\r\n9x APIsec University Vouchers (Choose from: CASA, ACP, or APU+)\r\n\r\nDirect Internship Interview Pipeline (Top 50 Leaderboard)\r\n\r\n[4th - 10th Place]\r\n\r\n1x .XYZ Domain (1-Year Free Domain)\r\n\r\nAPIsec University Vouchers (CASA, ACP, or APU+ combinations)\r\n\r\nDirect Internship Interview Pipeline (Top 50 Leaderboard)\r\n\r\n[11th - 20th Place]\r\n\r\n1x APIsec University Voucher (Choose one: CASA, ACP, or APU+)\r\n\r\nDirect Internship Interview Pipeline (Top 50 Leaderboard)",
+    "format_id": 1,
+    "onsite": true,
+    "restrictions": "Open",
+    "url": "https://upsidectf.online/",
+    "public_votable": false
+  },
+  {
+    "organizers": [
+      {
+        "id": 333,
+        "name": "CSG"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3130/",
+    "ctf_id": 926,
+    "weight": 41.59,
+    "duration": {
+      "hours": 0,
+      "days": 2
+    },
+    "live_feed": "",
+    "logo": "",
+    "id": 3130,
+    "title": "TexSAW 2026",
+    "start": "2026-03-27T12:00:00+00:00",
+    "participants": 18,
+    "location": "",
+    "finish": "2026-03-29T12:00:00+00:00",
+    "description": "",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Open",
+    "url": "",
+    "public_votable": false
+  },
+  {
+    "organizers": [
+      {
+        "id": 114856,
+        "name": "kalmarunionen"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/2983/",
+    "ctf_id": 813,
+    "weight": 49.97,
+    "duration": {
+      "hours": 0,
+      "days": 2
+    },
+    "live_feed": "",
+    "logo": "https://ctftime.org//media/events/kalmar-logo_1.png",
+    "id": 2983,
+    "title": "KalmarCTF 2026",
+    "start": "2026-03-27T17:00:00+00:00",
+    "participants": 41,
+    "location": "",
+    "finish": "2026-03-29T17:00:00+00:00",
+    "description": "Welcome to KalmarCTF 2026, brought to you by Kalmarunionen!\r\n\r\nThe competition will take place from Friday, 27 March 2026, 17:00 UTC to Sunday, 29 March 2026, 17:00 UTC.\r\n\u26a0\ufe0f Note: Europe switches from Central European Time (CET, UTC+1) to Central European Summer Time (CEST, UTC+2) on Sunday, 29 March 2026. This means the start time is 18:00 CET, and the end time is 19:00 CEST local time.\r\n\r\nExpect sweet challenges which are both original and challenging.\r\n\r\nDiscord: https://discord.gg/adQNMZRcJU",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Open",
+    "url": "https://kalmarc.tf/",
+    "public_votable": true
+  },
+  {
+    "organizers": [
+      {
+        "id": 277562,
+        "name": "HackDayCTF"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3039/",
+    "ctf_id": 1060,
+    "weight": 0,
+    "duration": {
+      "hours": 0,
+      "days": 1
+    },
+    "live_feed": "",
+    "logo": "https://ctftime.org//media/events/hackday_1.png",
+    "id": 3039,
+    "title": "HackDay 2026 - Finals",
+    "start": "2026-03-27T18:00:00+00:00",
+    "participants": 12,
+    "location": "",
+    "finish": "2026-03-28T18:00:00+00:00",
+    "description": "The HackDay challenge is a French cybersecurity competition for graduate students.\r\n\r\nThe 25 teams selected during the online qualification phase will be invited to compete during the grand final, which will take place on-site within the ESIEE Paris engineering school.\r\n\r\nThe categories are: Crypto, Forensic, Hardware, WEB, Stegano, Reverse and more !\r\n\r\nThe three winning teams will be rewarded with many prizes.",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Academic",
+    "url": "https://hackday.fr/",
+    "public_votable": false
+  },
+  {
+    "organizers": [
+      {
+        "id": 39352,
+        "name": "CODEGATE"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3131/",
+    "ctf_id": 3,
+    "weight": 62.0,
+    "duration": {
+      "hours": 15,
+      "days": 0
+    },
+    "live_feed": "",
+    "logo": "",
+    "id": 3131,
+    "title": "Codegate CTF 2026 Preliminary",
+    "start": "2026-03-28T00:00:00+00:00",
+    "participants": 32,
+    "location": "",
+    "finish": "2026-03-28T15:00:00+00:00",
+    "description": "1. CODEGATE 2026 CTF has two divisions: Junior and General.\r\n2. Conditions of participation for each division:\r\n   - Junior Division: Individual competition, only for those born in 2008 or later.\r\n   - General Division: Team competition, for everyone else not in the Junior Division. Participants eligible for the Junior Division may also compete in the General Division, but they cannot participate in both divisions simultaneously.\r\n3. Challenges in the Junior Division may differ from those in the General Division, although there may be some common challenges.\r\n4. General Division team member limits:\r\n   - Preliminary Round: No limit on the number of team members (10 or less recommended).\r\n   - Final Round: Maximum of 4 members. The team captain has the authority to decide the team members for the final round. Remote participation is not allowed; all members must be physically present.\r\n   \r\n5. Official communication channel: Discord (We will communicate any updates during the competition via Discord).\r\n6. Questions about challenges should be asked by opening a ticket on Discord.\r\n7. Actions that may result in disqualification:\r\n   - Sharing or seeking clues, hints, flags, or answers with participants outside of your team.\r\n   - Participating in multiple teams.\r\n   - Interfering with, obstructing, or disrupting other teams, participants, or organizers (including, but not limited to, DoS and DDoS attacks).\r\n   - Attacking or spying on other teams, participants, or organizers.\r\n   - Brute-forcing flags on the *.codegate.org flag authentication system.\r\n   - Intentionally hindering others from submitting or obtaining flags.\r\n   - Participating in divisions not allowed by the rules (e.g., participating in the Junior Division if born before 2005, or participating in both the Junior and General Divisions simultaneously).\r\n   - Attacking machines or infrastructure not designated as challenges in the competition.\r\n   - Failing to provide a reasonable explanation for suspected cheating.\r\n8. Write-up submission:\r\n   - General Division: Top 25 teams must submit write-ups within 24 hours of the preliminary round ending.\r\n   - Junior Division: Top 25 participants must submit write-ups within 24 hours of the preliminary round ending.\r\n   - Write-ups should be submitted to codegateqna@gmail.com.\r\n9. Finalist teams announcement:\r\n   -  Finalists will be officially announced after organizers have reviewed the top teams' write-ups.\r\n   - The scoreboard cannot be used to confirm finalist teams, even after the preliminary round ends.\r\n   - Number of finalist teams:\r\n     - General Division: 20 teams (19 from the preliminary round, 1 from the winner of CODEGATE 2025 CTF Finals General Division).\r\n     - Junior Division: Top 20 participants from the preliminary round.\r\n   - User accounts created during preliminary registration must belong to the participant. Identification is required for the final round.\r\n   \r\n   \r\nDisclaimer: We organizers will do our best to enforce these rules. However, if a situation arises that cannot be reasonably resolved, We will hold an internal meeting to discuss the issue and communicate the decision to the affected participants.\r\n",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "<Hacking Competition>\r\n1st\r\nPrize money 50,000,000KRW\r\nAutomatically qualified for the CODEGATE 2027\r\n\r\n2nd\r\nPrize money 10,000,000KRW\r\n\r\n3rd\r\nPrize money 5,000,000KRW\r\n\r\n\r\n<Junior Hacking Competition>\r\n\r\n1st\r\nPrize money 3,000,000KRW\r\n\r\n2nd\r\nPrize money 2,000,000KRW\r\n\r\n3rd\r\nPrize money 1,000,000KRW",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Open",
+    "url": "http://ctf.codegate.org/",
+    "public_votable": true
+  },
+  {
+    "organizers": [
+      {
+        "id": 186802,
+        "name": "QarabagTeam"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3200/",
+    "ctf_id": 1395,
+    "weight": 0,
+    "duration": {
+      "hours": 0,
+      "days": 1
+    },
+    "live_feed": "",
+    "logo": "https://ctftime.org//media/events/IMG_4954.jpeg",
+    "id": 3200,
+    "title": "NovruzCTF 2026",
+    "start": "2026-03-28T05:00:00+00:00",
+    "participants": 11,
+    "location": "",
+    "finish": "2026-03-29T05:00:00+00:00",
+    "description": "NovruzCTF 2026 is the first edition of an annual online Jeopardy-style competition organized by QarabagTeam to celebrate the spring holiday of Novruz. Taking place in March 2026, the event welcomes participants from all over the world. While everyone can compete for glory and community recognition, a special prize pool is reserved for Azerbaijani teams: 1st place \u2013 250 AZN, 2nd place \u2013 150 AZN, 3rd place \u2013 100 AZN. Built on the principles of openness and freedom, NovruzCTF aims to foster a friendly learning environment, with future plans to evolve into an Attack-Defense format. Join us to welcome spring with puzzles, pixels, and packets!",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "1st place-250 AZN\r\n2nd place - 150 AZN\r\n3rd place - 100 AZN",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Casual",
+    "url": "https://canyouhack.org/",
+    "public_votable": false
+  },
+  {
+    "organizers": [
+      {
+        "id": 201667,
+        "name": "Laokoon SecurITy"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3084/",
+    "ctf_id": 853,
+    "weight": 0,
+    "duration": {
+      "hours": 10,
+      "days": 0
+    },
+    "live_feed": "",
+    "logo": "https://ctftime.org//media/events/image_5.png",
+    "id": 3084,
+    "title": "Flag Wars",
+    "start": "2026-03-28T09:00:00+00:00",
+    "participants": 9,
+    "location": "Godesberger Allee 125, Bonn - Germany",
+    "finish": "2026-03-28T19:00:00+00:00",
+    "description": "FLAG WARS - EPISODE IV\r\nTHE RETURN OF THE CTF\r\n\r\nThe CTF hosted by Laokoon Security, IBM and CGI returns to IBM Garage for Defense for the fourth time!\r\n100 Hackers in teams up to four players will compete against each other to win valuable prices.",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "1. Place: tba.\r\n2. Place: tba.\r\n3. Place: tba",
+    "format_id": 1,
+    "onsite": true,
+    "restrictions": "Invited",
+    "url": "https://laokoon-security.com/ctf2026",
+    "public_votable": false
+  },
+  {
+    "organizers": [
+      {
+        "id": 406018,
+        "name": "TH3_RANG3RS"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3183/",
+    "ctf_id": 1530,
+    "weight": 0.0,
+    "duration": {
+      "hours": 0,
+      "days": 1
+    },
+    "live_feed": "",
+    "logo": "https://ctftime.org//media/events/CTF_Logo1.png",
+    "id": 3183,
+    "title": "KAALCHAKRA CTF",
+    "start": "2026-03-28T09:00:00+00:00",
+    "participants": 8,
+    "location": "",
+    "finish": "2026-03-29T09:00:00+00:00",
+    "description": "KAALCHAKRA CTF 2026\r\n\r\nOrganised By:\r\nNational Forensic Sciences University (NFSU), Goa Campus x TH3_RANG3RS\r\n\r\nEligibility: Open to all UG/PG College Students across India\r\n\r\nPrize: \u20b92,00,000 Prize Pool & Goodies!\r\n\r\nCTF TIMELINE:\r\n\r\nRound 1 (Online Prelims): March 28, 2026 (24-Hour Battle)\r\n\r\nRound 2 (Offline Finals - Top 25): April 11, 2026 @ NFSU Goa Campus\r\n\r\nTeam Size: 1-3 \r\nEntry Fee: \u20b9300 per team (excluding taxes)\r\nRegistration Deadline: March 26, 2026\r\n\r\nDOMAINS\r\nWeb Exploitation | Cryptography | Forensics | Reverse Engineering | OSINT | AI\r\n\r\nRegister Now: https://forms.gle/WXpCAKuS7BNV2u5n9\r\n\r\nOfficial Website: kaalchakractf.com\r\n\r\nDiscord: https://discord.gg/q4Pam5h3Bd\r\n\r\nFOLLOW OUR SOCIAL CHANNELS:\r\n\r\nInstagram: instagram.com/kaalchakra_ctf\r\nLinkedIn: linkedin.com/in/kaalchakra-ctf\r\nX(Twitter): x.com/kaalchakra_ctf\r\n\r\nContact for Queries: \r\nDrop your questions in the _#queries_ channel under the Public Lobby on our official Discord server!\r\n\r\nThank you NFSU for giving this opportunity and support. Also thanks to Beeceptor as API Partner and .xyz as Inkind Partner. ",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "Prize Pool Worth \u20b92,00,000/-\r\n+ Swags & Goodies.",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Open",
+    "url": "https://kaalchakractf.com/",
+    "public_votable": false
+  },
+  {
+    "organizers": [
+      {
+        "id": 27094,
+        "name": "VolgaCTF.org"
+      }
+    ],
+    "ctftime_url": "https://ctftime.org/event/3045/",
+    "ctf_id": 52,
+    "weight": 38.67,
+    "duration": {
+      "hours": 0,
+      "days": 1
+    },
+    "live_feed": "https://ctftime.org/live/3045/",
+    "logo": "https://ctftime.org//media/events/logo-social-yellow_18.png",
+    "id": 3045,
+    "title": "VolgaCTF 2026 Qualifier",
+    "start": "2026-03-28T13:00:00+00:00",
+    "participants": 53,
+    "location": "",
+    "finish": "2026-03-29T13:00:00+00:00",
+    "description": "VolgaCTF is an international interuniversity cybersecurity competition organised by a group of IT enthusiasts in collaboration with the Institute of Informatics, Mathematics and Electronics of Samara University.\r\n\r\nVolgaCTF 2026 Qualifier is an online competition. Top teams will be invited to participate in VolgaCTF 2026 Final, which will be held in Samara, Russia on September 14-18.\r\n\r\nSign-up will be opened on March 4th.",
+    "format": "Jeopardy",
+    "is_votable_now": false,
+    "prizes": "",
+    "format_id": 1,
+    "onsite": false,
+    "restrictions": "Open",
+    "url": "https://q.2026.volgactf.ru/",
+    "public_votable": true
+  }
+]
